@@ -10,50 +10,80 @@ MAKALELER = [
   # ------------------------------------------------------------------ AİLE
   {
     "slug": "anlasmali-bosanma-nasil-yapilir.html",
-    "cat": "Aile Hukuku", "tarih": "2026-11-17", "read": "5 dk okuma",
+    "cat": "Aile Hukuku", "tarih": "2026-11-17", "guncelleme": "2026-12-13", "read": "9 dk okuma",
     "title": "Anlaşmalı Boşanma Nasıl Yapılır? | Gelegen Hukuk Bürosu",
     "desc": "Anlaşmalı boşanmanın şartları, gerekli belgeler, boşanma protokolünde yer alması gerekenler ve süreç. Gelegen Hukuk, Malatya.",
     "h1": "Anlaşmalı Boşanma Nasıl Yapılır?",
-    "lead": "Eşlerin boşanma ve sonuçları üzerinde anlaştığı durumlarda anlaşmalı boşanma, en hızlı ve en az yıpratıcı yoldur. Bu yazıda şartları, gerekli belgeleri ve süreci özetliyoruz.",
+    "lead": "Eşlerin boşanma ve sonuçları üzerinde anlaştığı durumlarda anlaşmalı boşanma, en hızlı ve en az yıpratıcı yoldur. Bu yazıda şartları, protokolde nelerin yer alması gerektiğini, duruşmada neler olduğunu ve kararın nasıl kesinleştiğini anlatıyoruz.",
     "body": """
           <h2>Anlaşmalı boşanmanın şartları</h2>
-          <p>Türk Medeni Kanunu m. 166/3 uyarınca anlaşmalı boşanmaya karar verilebilmesi için üç temel koşul aranır:</p>
+          <p>Türk Medeni Kanunu m. 166/3 uyarınca anlaşmalı boşanmaya karar verilebilmesi için şu koşulların birlikte bulunması gerekir:</p>
           <ul>
             <li>Evliliğin <strong>en az bir yıl</strong> sürmüş olması,</li>
-            <li>Eşlerin <strong>birlikte</strong> başvurması ya da bir eşin açtığı davayı diğerinin kabul etmesi,</li>
-            <li>Hâkimin tarafları bizzat dinleyerek iradelerin serbestçe açıklandığına kanaat getirmesi.</li>
+            <li>Eşlerin mahkemeye <strong>birlikte</strong> başvurması ya da bir eşin açtığı davayı diğerinin kabul etmesi,</li>
+            <li>Hâkimin tarafları <strong>bizzat dinleyerek</strong> iradelerinin serbestçe açıklandığına kanaat getirmesi,</li>
+            <li>Hâkimin, boşanmanın malî sonuçları ve çocukların durumu hakkında tarafların kabul ettiği düzenlemeyi <strong>uygun bulması</strong>.</li>
           </ul>
-          <p>Bu şartlardan biri karşılanmıyorsa boşanma, çekişmeli boşanma usulüne göre yürür.</p>
+          <p>Son şart önemlidir: Hâkim protokolü olduğu gibi onaylamak zorunda değildir. Özellikle çocukların menfaati gerektiriyorsa, örneğin iştirak nafakası çocuğun ihtiyaçlarını karşılamayacak kadar düşükse, hâkim gerekli gördüğü değişiklikleri yapabilir. Taraflar bu değişiklikleri kabul ederse boşanmaya karar verilir. Bu şartlardan biri karşılanmıyorsa boşanma ancak <a href="cekismeli-bosanma-davasi.html">çekişmeli boşanma</a> usulüne göre mümkündür.</p>
+
+          <h2>Dava hangi mahkemede açılır?</h2>
+          <p>Boşanma davalarında görevli mahkeme <strong>aile mahkemesidir</strong>; aile mahkemesi bulunmayan yerlerde davaya asliye hukuk mahkemesi aile mahkemesi sıfatıyla bakar. Yetkili mahkeme ise eşlerden birinin yerleşim yeri veya eşlerin davadan önce <strong>son altı aydır birlikte oturdukları yer</strong> mahkemesidir (TMK m. 168). Örneğin eşlerden biri Malatya'da yaşıyorsa dava Malatya aile mahkemesinde açılabilir; diğer eşin başka bir ilde oturması buna engel değildir.</p>
 
           <h2>Boşanma protokolü nedir, neler yer almalı?</h2>
-          <p>Anlaşmalı boşanmanın özü, tarafların boşanmanın malî ve kişisel sonuçları üzerinde yazılı olarak anlaştığı <strong>boşanma protokolü</strong>dür. Hâkimin protokolü onaylaması için uyuşmazlık doğurabilecek tüm konuların açıkça düzenlenmiş olması gerekir:</p>
+          <p>Anlaşmalı boşanmanın özü, tarafların boşanmanın malî ve kişisel sonuçları üzerinde yazılı olarak anlaştığı <strong>boşanma protokolü</strong>dür. Protokol ne kadar açık ve eksiksiz yazılırsa hem hâkimin onayı kolaylaşır hem de boşanmadan sonra yeni bir dava açılma ihtimali azalır. Başlıca konular şunlardır:</p>
           <ul>
-            <li><strong>Velayet:</strong> Ortak çocuğun velayetinin kime bırakılacağı,</li>
-            <li><strong>Kişisel ilişki:</strong> Velayeti almayan eşin çocukla göreceği günler ve koşullar,</li>
-            <li><strong>İştirak nafakası:</strong> Çocuğun giderlerine katkı payı,</li>
-            <li><strong>Yoksulluk nafakası:</strong> Boşanma yüzünden yoksulluğa düşecek eş için nafaka olup olmayacağı,</li>
-            <li><strong>Maddi ve manevi tazminat</strong> talepleri,</li>
-            <li><strong>Mal paylaşımı:</strong> Edinilmiş mallara ilişkin düzenleme ya da ayrı dava saklı tutulacaksa bunun belirtilmesi.</li>
+            <li><strong>Velayet:</strong> Ortak çocukların velayetinin hangi eşte kalacağı. Birden fazla çocuk varsa her biri için ayrı ayrı yazılmalıdır.</li>
+            <li><strong>Çocukla kişisel ilişki:</strong> Velayeti almayan eşin çocuğu hangi günlerde, hangi saatlerde ve yatılı mı yatısız mı göreceği. Hafta sonları, dinî bayramlar, yılbaşı, doğum günleri ve yaz tatili ayrı ayrı belirlenmeli, çocuğun nerede teslim alınıp teslim edileceği yazılmalıdır. Ayrıntılı bilgi için <a href="velayet-davasi.html">velayet yazımıza</a> bakabilirsiniz.</li>
+            <li><strong>İştirak nafakası:</strong> Velayeti almayan eşin çocuğun giderlerine aylık ne kadar katkıda bulunacağı, ödemenin hangi gün ve hangi hesaba yapılacağı, her yıl hangi oranda artırılacağı (örneğin TÜFE veya ÜFE oranında).</li>
+            <li><strong>Yoksulluk nafakası:</strong> Boşanma yüzünden yoksulluğa düşecek eş için nafaka ödenip ödenmeyeceği; ödenecekse miktarı ve artış koşulu, ödenmeyecekse tarafların bu haktan açıkça <strong>feragat ettiği</strong>. Nafaka türleri için <a href="nafaka-turleri.html">nafaka yazımıza</a> bakabilirsiniz.</li>
+            <li><strong>Maddi ve manevi tazminat:</strong> Ödenecek tutar ya da tarafların karşılıklı olarak tazminat talep etmediği.</li>
+            <li><strong>Mal rejiminin tasfiyesi:</strong> Ev, araç, banka hesapları, ev eşyası ve varsa borçların (özellikle konut veya taşıt kredisinin) nasıl paylaşılacağı; tapu veya ruhsat devrinin ne zaman yapılacağı ve devir masrafını kimin karşılayacağı.</li>
+            <li><strong>Ziynet eşyası:</strong> Düğünde takılan altın ve takıların kimde kalacağı ya da iade edilip edilmeyeceği.</li>
+            <li><strong>Yargılama giderleri ve vekâlet ücreti:</strong> Kimin üstleneceği; tarafların kararın kesinleşmesini hızlandırmak için kanun yoluna başvurmayacakları.</li>
           </ul>
+          <p>Mal paylaşımı konusunda özellikle dikkatli olmak gerekir. Protokolde yalnızca "tarafların birbirinden başkaca bir talebi yoktur" gibi genel bir ifadeye yer verilmesi, Yargıtay uygulamasında çoğu zaman mal rejiminden doğan alacaklardan vazgeçildiği anlamına gelmez; paylaşım açıkça düzenlenmemişse boşanmadan sonra ayrıca <a href="bosanmada-mal-paylasimi.html">mal paylaşımı davası</a> açılabilir. Mallar protokolde paylaşılmayacaksa, bu konudaki hakların saklı tutulduğunun yazılması tartışmayı önler.</p>
+
+          <h2>Duruşmada neler olur?</h2>
+          <p>Anlaşmalı boşanma davası genellikle tek duruşmada görülür. Hâkim duruşmada her iki eşi de <strong>bizzat</strong> dinler; boşanmak istediklerini, protokolü okuyup anlayarak ve kimsenin baskısı olmadan imzaladıklarını teyit eder. Bu beyan vekil aracılığıyla verilemez; avukatınız duruşmada yanınızda bulunabilir ama sizin yerinize beyanda bulunamaz.</p>
+          <p>Hâkim protokolü uygun bulursa boşanmaya ve protokoldeki düzenlemelere hükmeder. Taraflardan biri duruşmada boşanmak istemediğini söyler ya da protokolün bir maddesinden dönerse anlaşmalı boşanma şartları ortadan kalkar; dava, çekişmeli boşanma hükümlerine göre devam edebilir. Yargıtay uygulamasında, karar kesinleşinceye kadar taraflardan birinin anlaşmadan dönebileceği kabul edilmektedir.</p>
 
           <h2>Gerekli belgeler</h2>
           <ul>
             <li>Tarafların kimlik belgeleri,</li>
-            <li>Taraflarca imzalanmış boşanma protokolü,</li>
+            <li>Her sayfası taraflarca imzalanmış boşanma protokolü,</li>
             <li>Dava dilekçesi,</li>
-            <li>Varsa vekâletname (avukatla takip ediliyorsa).</li>
+            <li>Varsa vekâletname (dava avukatla takip ediliyorsa).</li>
           </ul>
+          <p>Nüfus kayıtları ve evlilik bilgileri mahkemece elektronik ortamda kontrol edildiğinden, kural olarak ayrıca nüfus kayıt örneği getirilmesi gerekmez.</p>
 
-          <h2>Süreç ne kadar sürer?</h2>
-          <p>Anlaşmalı boşanma genellikle <strong>tek duruşmada</strong> sonuçlanır. Her iki eşin de duruşmada hazır bulunup iradesini beyan etmesi zorunludur; bu beyan vekâletle değil, eşin kendisi tarafından yapılır. Kararın yazılması, tebliği ve kesinleşmesiyle süreç tamamlanır. Uygulamada başvurudan kesinleşmeye kadar geçen süre mahkemenin yoğunluğuna göre değişir.</p>
+          <h2>Karar ne zaman kesinleşir?</h2>
+          <p>Boşanma kararı verildikten sonra gerekçeli karar yazılır ve taraflara tebliğ edilir. Kararın kesinleşmesi için tebliğden itibaren <strong>iki haftalık istinaf süresinin</strong> geçmesi beklenir (HMK m. 345). Taraflar duruşmada istinaf hakkından feragat ettiklerini beyan ederse karar daha kısa sürede kesinleşebilir. Kesinleşen karar mahkeme tarafından nüfus müdürlüğüne bildirilir ve nüfus kaydına işlenir.</p>
+          <p>Boşanmanın ne kadar sürdüğü mahkemenin iş yüküne ve duruşma gününe bağlıdır; ayrıntılar için <a href="bosanma-davasi-ne-kadar-surer.html">boşanma davası ne kadar sürer</a> yazımıza bakabilirsiniz.</p>
+
+          <h2>Boşanmadan sonra soyadı ve yeniden evlenme</h2>
+          <p>Boşanan kadın, kural olarak evlenmeden önceki soyadını yeniden alır. Önceki eşinin soyadını kullanmakta menfaati olduğunu ve bunun eşine zarar vermeyeceğini gösterirse, hâkimden bu soyadını kullanmaya devam etmek için izin isteyebilir (TMK m. 173). Kadın için evliliğin sona ermesinden itibaren <strong>300 günlük bekleme süresi</strong> bulunur; bu süre doğumla sona erer ve gebe olmadığının belgelenmesi hâlinde mahkemece kaldırılabilir (TMK m. 132).</p>
 
           <h2>Sık yapılan hatalar</h2>
           <ul>
-            <li>Protokolde mal paylaşımının belirsiz bırakılması — ileride ayrı bir mal rejimi davasına yol açabilir.</li>
-            <li>Nafaka miktarının güncellenme koşuluna yer verilmemesi.</li>
-            <li>Çocukla kişisel ilişkinin genel ifadelerle yazılması — uygulamada anlaşmazlık doğurur.</li>
+            <li>Protokolde mal paylaşımının belirsiz bırakılması veya genel ifadelerle geçiştirilmesi — boşanmadan sonra ayrı bir mal rejimi davasına yol açabilir.</li>
+            <li>Nafaka miktarının yıllık artış koşuluna yer verilmemesi — enflasyon karşısında nafaka kısa sürede değer kaybeder ve uyarlama davası gerekir.</li>
+            <li>Çocukla kişisel ilişkinin "uygun zamanlarda görüşür" gibi genel ifadelerle yazılması — uygulamada en sık anlaşmazlık çıkan konudur.</li>
+            <li>Kredi borcunun kimin tarafından ödeneceğinin yazılmaması — borç tapu sahibinden bağımsız olarak kredi sözleşmesini imzalayana aittir.</li>
+            <li>Protokolün duruşmadan hemen önce, okunmadan imzalanması — imzalanan her madde boşanmadan sonra ilam niteliğinde uygulanır.</li>
           </ul>
 """,
+    "sss": [
+      ("Evliliğim bir yıldan kısa sürdü, anlaşmalı boşanabilir miyim?",
+       "Hayır. Anlaşmalı boşanma için evliliğin en az bir yıl sürmüş olması şarttır (TMK m. 166/3). Bir yıl dolmadan boşanmak isteyen eşler, kanunda sayılan diğer boşanma sebeplerinden birine dayanarak çekişmeli boşanma davası açabilir."),
+      ("Anlaşmalı boşanma duruşmasına sadece avukat gidebilir mi?",
+       "Hayır. Hâkimin her iki eşi de bizzat dinlemesi zorunludur. Avukat duruşmada eşin yanında bulunabilir, ancak boşanma iradesine ilişkin beyanı eşin kendisi verir."),
+      ("Protokol imzalandıktan sonra vazgeçmek mümkün mü?",
+       "Evet. Yargıtay uygulamasında, boşanma kararı kesinleşinceye kadar eşlerden birinin anlaşmadan dönebileceği kabul edilmektedir. Bu durumda anlaşmalı boşanma şartları ortadan kalkar ve dava çekişmeli boşanma hükümlerine göre değerlendirilir."),
+      ("Hâkim protokolü değiştirebilir mi?",
+       "Hâkim, tarafların anlaşmasını uygun bulmazsa, özellikle çocukların menfaati gerektiriyorsa protokolde değişiklik yapabilir. Boşanmaya karar verilebilmesi için tarafların bu değişiklikleri de kabul etmesi gerekir."),
+      ("Mal paylaşımı protokolde yazılmazsa ne olur?",
+       "Mal rejiminin tasfiyesi protokolde açıkça düzenlenmemişse, eşler boşanmadan sonra ayrı bir mal paylaşımı davası açabilir. Yargıtay uygulamasına göre bu dava için zamanaşımı süresi, boşanma kararının kesinleşmesinden itibaren on yıldır."),
+    ],
   },
   {
     "slug": "cekismeli-bosanma-davasi.html",
@@ -513,20 +543,22 @@ MAKALELER += [
   },
   {
     "slug": "bosanmada-mal-paylasimi.html",
-    "cat": "Aile Hukuku", "tarih": "2026-11-17", "read": "6 dk okuma",
+    "cat": "Aile Hukuku", "tarih": "2026-11-17", "guncelleme": "2026-12-13", "read": "10 dk okuma",
     "title": "Boşanmada Mal Paylaşımı Nasıl Yapılır? | Gelegen Hukuk Bürosu",
     "desc": "Edinilmiş mallara katılma rejimi, kişisel mallar, katılma alacağı, 2002 öncesi mallar ve mal paylaşımı davası. Gelegen Hukuk, Malatya.",
     "h1": "Boşanmada Mal Paylaşımı Nasıl Yapılır?",
-    "lead": "Boşanmada en çok merak edilen konulardan biri, evlilik süresince edinilen malların nasıl paylaşılacağıdır. Türk hukukunda paylaşım, eşlerin tabi olduğu mal rejimine göre yapılır. Bu yazıda temel kuralları özetliyoruz.",
+    "lead": "Boşanmada en çok merak edilen konulardan biri, evlilik süresince edinilen malların nasıl paylaşılacağıdır. Türk hukukunda paylaşım, eşlerin tabi olduğu mal rejimine göre yapılır. Bu yazıda temel kuralları, sık karşılaşılan durumları ve örnek bir hesaplamayı anlatıyoruz.",
     "body": """
           <h2>Yasal mal rejimi: edinilmiş mallara katılma</h2>
-          <p>Eşler evlenmeden önce veya evlilik sırasında noterde başka bir mal rejimi seçmemişse, 1 Ocak 2002 tarihinden itibaren <strong>edinilmiş mallara katılma rejimi</strong> uygulanır (TMK m. 202). Bu rejimde her eşin malları ikiye ayrılır: <strong>edinilmiş mallar</strong> ve <strong>kişisel mallar</strong>.</p>
+          <p>Eşler evlenmeden önce veya evlilik sırasında noterde başka bir mal rejimi seçmemişse, 1 Ocak 2002 tarihinden itibaren <strong>edinilmiş mallara katılma rejimi</strong> uygulanır (TMK m. 202). Bu rejimde her eş kendi mallarını yönetir ve kullanır; paylaşım evlilik sürerken değil, mal rejimi sona erdiğinde yapılır. Boşanmada her eşin malları ikiye ayrılır: <strong>edinilmiş mallar</strong> ve <strong>kişisel mallar</strong>.</p>
+          <p>Paylaşımda belirleyici olan, malın tapuda veya ruhsatta kimin adına kayıtlı olduğu değil, <strong>nasıl ve ne zaman edinildiğidir</strong>. Eşlerden birinin adına kayıtlı bir ev de diğer eşin katılma alacağına konu olabilir.</p>
 
           <h2>Edinilmiş mallar</h2>
           <p>Bir eşin evlilik süresince <strong>karşılığını vererek</strong> elde ettiği malvarlığı değerleridir (TMK m. 219). Başlıcaları:</p>
           <ul>
             <li>Çalışmasının karşılığı olan edinimler (maaş, kazanç ve bunlarla alınan mallar),</li>
             <li>Sosyal güvenlik ve sosyal yardım kurumlarının yaptığı ödemeler,</li>
+            <li>Çalışma gücünün kaybı nedeniyle ödenen tazminatlar,</li>
             <li>Kişisel malların gelirleri (ör. evlilik öncesi alınmış bir evin kira geliri),</li>
             <li>Edinilmiş malların yerine geçen değerler.</li>
           </ul>
@@ -538,25 +570,75 @@ MAKALELER += [
             <li>Evlilik sırasında <strong>miras veya bağış</strong> gibi karşılıksız kazanma yoluyla edinilen mallar,</li>
             <li>Manevi tazminat alacakları ve kişisel malların yerine geçen değerler (TMK m. 220).</li>
           </ul>
+          <p>Bir malın kişisel mal olduğunu iddia eden eş bunu ispatlamakla yükümlüdür; ispat edilemeyen mallar edinilmiş mal sayılır (TMK m. 222).</p>
+
+          <h2>Sık karşılaşılan durumlar</h2>
+          <ul>
+            <li><strong>Evlilik içinde alınan ev veya araç:</strong> Eşlerden birinin çalışma geliriyle, hangi eşin adına olursa olsun evlilik içinde alınan ev veya araç kural olarak edinilmiş maldır.</li>
+            <li><strong>Evlilikten önce alınıp kredisi evlilikte ödenen ev:</strong> Evlilikten önce ödenen peşinat ve taksitler kişisel mal sayılırken, evlilik içinde maaşla ödenen kredi taksitleri edinilmiş mal katkısıdır. Paylaşım, ödemelerin bu iki döneme düşen oranına göre hesaplanır.</li>
+            <li><strong>Miras kalan veya bağışlanan mallar:</strong> Anne ya da babadan kalan ev, evlilik içinde edinilmiş olsa bile kişisel maldır ve paylaşıma girmez. Ancak bu evin kira gelirleriyle alınan yeni mallar edinilmiş mal olabilir.</li>
+            <li><strong>Banka hesapları ve birikimler:</strong> Evlilik içinde maaştan biriktirilen paralar edinilmiş maldır; mal rejiminin sona erdiği tarihteki bakiye esas alınır.</li>
+            <li><strong>Kıdem tazminatı ve emeklilik ikramiyesi:</strong> Mal rejimi sona ermeden önce ödenmişse, evlilik süresine isabet eden kısmı kural olarak edinilmiş mal kabul edilir.</li>
+            <li><strong>Ziynet eşyası:</strong> Düğünde takılan altın ve takılar, Yargıtay uygulamasına göre kime takılmış olursa olsun, aksine bir örf veya anlaşma bulunmadıkça kadına bağışlanmış sayılır ve kadının kişisel malıdır. Bu nedenle ziynetler katılma alacağı hesabına değil, ayrı bir ziynet alacağı talebine konu olur.</li>
+          </ul>
 
           <h2>Katılma alacağı nasıl hesaplanır?</h2>
-          <p>Her eşin edinilmiş mallarının toplam değerinden, bu mallara ilişkin borçlar düşülür; kalan miktar <strong>artık değerdir</strong>. Her eş, diğer eşin artık değerinin <strong>yarısı</strong> üzerinde hak sahibidir (TMK m. 236). Karşılıklı alacaklar takas edilerek ödenecek tutar bulunur. Mallar, tasfiye anındaki (karara en yakın tarihteki) <strong>sürüm değerleriyle</strong> hesaba katılır.</p>
-          <p>Örneğin evlilik içinde bir eşin maaşıyla kendi adına alınan daire, kural olarak edinilmiş maldır ve diğer eş bu dairenin değerinin yarısı oranında katılma alacağı isteyebilir. Kredi borcu varsa önce borç düşülür.</p>
+          <p>Her eşin edinilmiş mallarının toplam değerinden, bu mallara ilişkin borçlar düşülür; kalan miktar <strong>artık değerdir</strong>. Her eş, diğer eşin artık değerinin <strong>yarısı</strong> üzerinde hak sahibidir (TMK m. 236). Karşılıklı alacaklar takas edilerek ödenecek tutar bulunur. Mallar, tasfiye anındaki (karara en yakın tarihteki) <strong>sürüm değerleriyle</strong> hesaba katılır; bu nedenle mal rejimi davalarında değer tespiti için çoğunlukla bilirkişi incelemesi yapılır.</p>
+
+          <h2>Örnek hesaplama</h2>
+          <p>Konuyu somutlaştırmak için basitleştirilmiş bir örnek verelim. Ayşe ve Mehmet 2015 yılında evlenmiş, 2025 yılında boşanma davası açılmıştır:</p>
+          <ul>
+            <li>Mehmet'in adına, evlilik içinde maaşıyla aldığı bir daire vardır. Dairenin bugünkü değeri <strong>3.000.000 TL</strong>, kalan kredi borcu <strong>1.000.000 TL</strong>'dir. Mehmet'in artık değeri: 3.000.000 − 1.000.000 = <strong>2.000.000 TL</strong>.</li>
+            <li>Ayşe'nin adına, evlilik içinde aldığı <strong>600.000 TL</strong> değerinde bir araç ve <strong>200.000 TL</strong> birikimi vardır; borcu yoktur. Ayşe'nin artık değeri: <strong>800.000 TL</strong>.</li>
+            <li>Ayşe, Mehmet'in artık değerinin yarısını (1.000.000 TL), Mehmet de Ayşe'nin artık değerinin yarısını (400.000 TL) talep edebilir.</li>
+            <li>Alacaklar takas edildiğinde Mehmet'in Ayşe'ye ödemesi gereken tutar: 1.000.000 − 400.000 = <strong>600.000 TL</strong>.</li>
+          </ul>
+          <p>Gerçek dosyalarda kişisel mal katkıları, değer artış payı, 2002 öncesi dönem ve faiz gibi unsurlar hesabı değiştirir; örnek yalnızca yöntemi göstermek içindir.</p>
+
+          <h2>Değer artış payı</h2>
+          <p>Bir eş, diğer eşe ait bir malın edinilmesine, iyileştirilmesine veya korunmasına <strong>karşılık almadan katkıda bulunmuşsa</strong>, mal rejiminin tasfiyesinde bu katkı oranında değer artış payı isteyebilir (TMK m. 227). Örneğin eşin kişisel malı olan evin tadilatına diğer eşin kendi parasıyla katkı yapması bu kapsamdadır. Değer artış payı, katılma alacağından önce hesaplanır.</p>
 
           <h2>2002 öncesi edinilen mallar</h2>
           <p>1 Ocak 2002 öncesinde evli olan eşler için o tarihe kadar <strong>mal ayrılığı rejimi</strong> geçerliydi. Bu dönemde edinilen mallar için katılma alacağı değil, ispat edilebilen katkı oranında <strong>katkı payı alacağı</strong> talep edilebilir. Uzun süreli evliliklerde tasfiye, iki dönem için ayrı ayrı yapılır.</p>
 
           <h2>Mal rejimi ne zaman sona erer?</h2>
-          <p>Boşanma hâlinde mal rejimi, <strong>boşanma davasının açıldığı tarihte</strong> sona erer (TMK m. 225). Bu tarihten sonra edinilen mallar paylaşıma girmez.</p>
+          <p>Boşanma hâlinde mal rejimi, <strong>boşanma davasının açıldığı tarihte</strong> sona erer (TMK m. 225). Bu tarihten sonra edinilen mallar paylaşıma girmez. Buna karşılık malların değeri, dava tarihindeki değil, tasfiye anındaki değeriyle hesaba katılır.</p>
+
+          <h2>Aile konutu şerhi ve ihtiyati tedbir</h2>
+          <p>Eşlerin birlikte yaşadığı ev <strong>aile konutu</strong> niteliğindeyse, malik eş diğer eşin açık rızası olmadan bu evi satamaz, devredemez veya kiraya veremez (TMK m. 194). Malik olmayan eş, tapu kütüğüne aile konutu şerhi verilmesini isteyebilir. Ayrıca mal rejimi davası sırasında malın elden çıkarılması riskine karşı mahkemeden tapu veya araç kaydına <strong>ihtiyati tedbir</strong> konulması talep edilebilir.</p>
+
+          <h2>Hangi belgeler ve deliller gerekir?</h2>
+          <ul>
+            <li>Tapu kayıtları ve taşınmazların edinme tarihleri,</li>
+            <li>Araç kayıtları ve satış sözleşmeleri,</li>
+            <li>Banka hesap dökümleri ve kredi sözleşmeleri,</li>
+            <li>Maaş bordroları ve SGK hizmet dökümleri,</li>
+            <li>Miras veya bağış yoluyla edinildiği iddia edilen mallar için veraset ilamı, bağış belgeleri ya da para transfer kayıtları.</li>
+          </ul>
+          <p>Mahkeme, tarafların bildirdiği kurumlardan kayıtları kendisi de getirtir ve malların değerini bilirkişi aracılığıyla tespit ettirir.</p>
 
           <h2>Mal paylaşımı davası</h2>
           <ul>
             <li><strong>Görevli mahkeme:</strong> Aile mahkemesi.</li>
-            <li><strong>Zaman:</strong> Boşanma davasıyla birlikte veya boşanma kararı kesinleştikten sonra ayrı bir davayla açılabilir. Uygulamada mal rejimi davası, boşanma davasının sonucunun beklenmesi nedeniyle çoğunlukla bekletilir.</li>
+            <li><strong>Zaman:</strong> Boşanma davasıyla birlikte veya boşanma kararı kesinleştikten sonra ayrı bir davayla açılabilir. Mal rejimi davası, boşanma davasının sonucuna bağlı olduğundan, boşanma kararı kesinleşinceye kadar çoğunlukla bekletilir.</li>
             <li><strong>Zamanaşımı:</strong> Yargıtay uygulamasına göre boşanma kararının kesinleşmesinden itibaren <strong>on yıl</strong>.</li>
-            <li><strong>İhtiyati tedbir:</strong> Dava sırasında malın elden çıkarılması riskine karşı tapu kaydına tedbir şerhi konulması istenebilir.</li>
+            <li><strong>Harç:</strong> Talep edilen alacak miktarı üzerinden nispi harç alınır; alacak tam bilinmiyorsa dava belirsiz alacak davası olarak açılıp bilirkişi raporundan sonra artırılabilir.</li>
+            <li><strong>Süre:</strong> Değer tespiti için bilirkişi incelemesi gerektiğinden, mal rejimi davaları genellikle boşanma davasından daha uzun sürer.</li>
           </ul>
+          <p>Eşler boşanma ve mal paylaşımı konusunda anlaşmışsa, paylaşım <a href="anlasmali-bosanma-nasil-yapilir.html">anlaşmalı boşanma protokolünde</a> ayrıntılı olarak düzenlenebilir; bu durumda ayrı bir mal rejimi davasına gerek kalmaz.</p>
 """,
+    "sss": [
+      ("Eşimin adına kayıtlı ev paylaşıma girer mi?",
+       "Ev evlilik içinde, eşinizin çalışma geliriyle alındıysa, tapuda yalnızca onun adına kayıtlı olsa bile kural olarak edinilmiş maldır. Bu durumda evin değerinden kredi borcu düşüldükten sonra kalan miktarın yarısı oranında katılma alacağı talep edebilirsiniz."),
+      ("Babamdan kalan ev boşanmada paylaşılır mı?",
+       "Hayır. Miras yoluyla edinilen mallar, evlilik sırasında edinilmiş olsa bile kişisel maldır ve paylaşıma girmez (TMK m. 220). Ancak eşiniz bu evin iyileştirilmesine kendi parasıyla katkıda bulunduysa değer artış payı isteyebilir."),
+      ("Düğünde takılan altınlar kime aittir?",
+       "Yargıtay uygulamasına göre düğünde takılan ziynet eşyası, kime takılmış olursa olsun, aksine bir örf veya anlaşma bulunmadıkça kadına bağışlanmış sayılır ve kadının kişisel malıdır. Ziynetler eşte kalmışsa iadesi ayrı bir dava ile istenebilir."),
+      ("Boşanma davası açıldıktan sonra alınan mallar paylaşılır mı?",
+       "Hayır. Mal rejimi boşanma davasının açıldığı tarihte sona erer (TMK m. 225). Bu tarihten sonra edinilen mallar paylaşıma girmez."),
+      ("Mal paylaşımı davası ne zamana kadar açılabilir?",
+       "Mal paylaşımı davası boşanma davasıyla birlikte veya boşanmadan sonra açılabilir. Yargıtay uygulamasına göre zamanaşımı süresi, boşanma kararının kesinleşmesinden itibaren on yıldır."),
+    ],
   },
   # ------------------------------------------------------------------ CEZA
   {

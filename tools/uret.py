@@ -194,22 +194,31 @@ def merkez_sayfa():
 # ============================================================ MAKALE
 def makale_sayfasi(m):
     alan = alan_by_kat(m["cat"])
+    guncel = m.get("guncelleme", m["tarih"])   # içerik sonradan genişletildiyse
     ld = {"@context": "https://schema.org", "@graph": [
         breadcrumb_ld([("", "Anasayfa"), ("makaleler.html", "Makaleler"), (m["slug"], m["h1"])]),
         {"@type": "Article", "headline": m["h1"], "description": m["desc"], "inLanguage": "tr-TR",
-         "articleSection": m["cat"], "datePublished": m["tarih"], "dateModified": m["tarih"],
+         "articleSection": m["cat"], "datePublished": m["tarih"], "dateModified": guncel,
          "mainEntityOfPage": {"@type": "WebPage", "@id": SITE + m["slug"]},
          "image": SITE + "assets/img/og-image.jpg",
          "author": {"@type": "Organization", "name": "Gelegen Hukuk Bürosu", "url": SITE},
          "publisher": KURULUS},
     ]}
+    # İsteğe bağlı "sss": yazının sonuna Sık Sorulan Sorular + FAQPage verisi
+    sss_html = ""
+    if m.get("sss"):
+        ld["@graph"].append(faq_ld(m["sss"], m["slug"] + "#sss"))
+        sss_html = (
+            "\n          <h2>Sık sorulan sorular</h2>\n"
+            '          <div class="accordion accordion--article">\n'
+            + faq_html(m["sss"]) + "\n          </div>\n")
     # Aynı alandaki diğer yazıların HEPSİ (şeritte 3'er görünür, kalanı kaydırılır).
     # Alanda 3'ten az yazı varsa diğer alanlardan 3'e tamamlanır.
     digerleri = [x for x in MAKALELER if x["cat"] == m["cat"] and x is not m]
     ayni_alan = len(digerleri)
     if len(digerleri) < 3:
         digerleri += [x for x in MAKALELER if x["cat"] != m["cat"]][:3 - len(digerleri)]
-    body, basliklar = basliklara_kimlik(m["body"])
+    body, basliklar = basliklara_kimlik(m["body"] + sss_html)
     toc = "\n".join(f'              <li><a href="#{k}">{t}</a></li>' for k, t in basliklar)
     alan_kart = ""
     if alan:
@@ -263,7 +272,7 @@ def makale_sayfasi(m):
           <div class="article-disclaimer">
             <p>Bu yazı yalnızca genel bilgilendirme amaçlıdır; somut olayınıza ilişkin hukuki görüş yerine
             geçmez. Süreler ve şartlar dosyanın özelliklerine ve güncel mevzuata göre değişebilir. Hak kaybı
-            yaşamamak için bir avukata danışmanız önerilir. Son güncelleme: {tarih_tr(m["tarih"])}.</p>
+            yaşamamak için bir avukata danışmanız önerilir. Son güncelleme: {tarih_tr(guncel)}.</p>
           </div>
           {'<div class="article-related article-related--mobile">' + alan_kart + '</div>' if alan else ''}
         </article>

@@ -45,7 +45,7 @@
 
   <url>
     <loc>https://gelegenhukuk.com/makaleler.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -87,14 +87,14 @@
 
   <url>
     <loc>https://gelegenhukuk.com/malatya-ceza-avukati.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://gelegenhukuk.com/malatya-is-hukuku-avukati.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -122,7 +122,7 @@
 
   <url>
     <loc>https://gelegenhukuk.com/malatya-ticaret-hukuku-avukati.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -277,6 +277,27 @@
   <url>
     <loc>https://gelegenhukuk.com/trafik-kazasi-tazminati.html</loc>
     <lastmod>2026-11-17</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://gelegenhukuk.com/zorunlu-arabuluculuk.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://gelegenhukuk.com/hakaret-sucu-ve-cezasi.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://gelegenhukuk.com/is-kazasi-tazminati.html</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>

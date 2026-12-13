@@ -718,6 +718,68 @@ MAKALELER += [
           <p>Şikâyetin yanı sıra, özellikle aile içinde veya yakın ilişkide yaşanan tehditlerde 6284 sayılı Kanun kapsamında <strong>uzaklaştırma ve koruma kararı</strong> talep edilebilir. Bu kararlar, ceza soruşturmasından bağımsız olarak hızla verilebilir.</p>
 """,
   },
+  {
+    "slug": "hakaret-sucu-ve-cezasi.html",
+    "cat": "Ceza Hukuku", "tarih": "2026-12-13", "read": "8 dk okuma",
+    "title": "Hakaret Suçu ve Cezası (TCK 125) | Gelegen Hukuk Bürosu",
+    "desc": "Hakaret suçunun unsurları, cezası, sosyal medya ve WhatsApp hakaretleri, şikâyet süresi, uzlaştırma ve manevi tazminat. Gelegen Hukuk.",
+    "h1": "Hakaret Suçu ve Cezası (TCK 125)",
+    "lead": "Hakaret, uygulamada en sık karşılaşılan suçlardan biridir; özellikle sosyal medya ve mesajlaşma uygulamaları nedeniyle şikâyet sayısı giderek artmaktadır. Bu yazıda hakaret suçunun unsurlarını, cezasını, şikâyet süresini ve mağdurun başvurabileceği yolları anlatıyoruz.",
+    "body": """
+          <h2>Hakaret suçu nedir?</h2>
+          <p>Türk Ceza Kanunu m. 125'e göre bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte <strong>somut bir fiil veya olgu isnat eden</strong> ya da <strong>sövmek suretiyle</strong> bir kimsenin onur, şeref ve saygınlığına saldıran kişi hakaret suçunu işlemiş olur. Kanun iki ayrı hareketi kapsar:</p>
+          <ul>
+            <li><strong>Somut fiil veya olgu isnadı:</strong> Kişinin belirli bir davranışta bulunduğunun ileri sürülmesi (örneğin "işyerinden para çaldı").</li>
+            <li><strong>Sövme:</strong> Somut bir olay göstermeksizin kişiyi aşağılayan söz veya davranışlar.</li>
+          </ul>
+          <p>Mağdurun yokluğunda işlenen hakaretin cezalandırılabilmesi için sözlerin <strong>en az üç kişiyle ihtilat edilerek</strong>, yani en az üç kişinin duyabileceği şekilde söylenmiş olması gerekir. Mağdura doğrudan yöneltilen sesli, yazılı veya görüntülü bir ileti ile işlenen hakaret de aynı şekilde cezalandırılır.</p>
+
+          <h2>Hakaretin cezası nedir?</h2>
+          <p>Hakaret suçunun temel cezası <strong>üç aydan iki yıla kadar hapis veya adli para cezasıdır</strong>. Bazı hâllerde ceza artırılır:</p>
+          <ul>
+            <li>Hakaretin <strong>alenen</strong>, yani belirsiz sayıda kişinin öğrenebileceği şekilde işlenmesi hâlinde ceza altıda biri oranında artırılır.</li>
+            <li>Hakaretin bir <strong>kamu görevlisine görevinden dolayı</strong> işlenmesi; dinî, siyasi, sosyal, felsefi inanç veya düşüncelerinden dolayı yahut kişinin mensup olduğu dinin kutsal saydığı değerlerden bahisle işlenmesi hâlinde cezanın alt sınırı <strong>bir yıldan</strong> az olamaz.</li>
+          </ul>
+          <p>Verilen ceza iki yıl veya daha az hapis olduğunda, koşulları varsa <a href="hagb-nedir.html">hükmün açıklanmasının geri bırakılması (HAGB)</a>, cezanın ertelenmesi veya adli para cezasına çevrilmesi gündeme gelebilir.</p>
+
+          <h2>Sosyal medya ve WhatsApp üzerinden hakaret</h2>
+          <p>Sosyal medya paylaşımları, yorumlar, doğrudan mesajlar ve WhatsApp yazışmaları da hakaret suçunu oluşturabilir. Herkese açık bir paylaşım veya yorum, belirsiz sayıda kişinin görebilmesi nedeniyle kural olarak <strong>alenî</strong> sayılır ve cezanın artırılmasına yol açar. Mağdura özel mesajla gönderilen hakaret ise TCK m. 125/2 kapsamında, ileti yoluyla işlenen hakaret olarak değerlendirilir.</p>
+          <p>Bu tür hakaretlerde delilleri kaybetmemek için:</p>
+          <ul>
+            <li>Paylaşımın veya mesajın, tarih, saat ve kullanıcı adını gösterecek şekilde <strong>ekran görüntüsünü</strong> alın,</li>
+            <li>Paylaşımın internet adresini (URL) kaydedin,</li>
+            <li>Mesajları silmeyin; mümkünse yazışmayı bütün olarak dışa aktarın,</li>
+            <li>Paylaşımı gören kişiler varsa tanık olarak bildirebileceğinizi unutmayın.</li>
+          </ul>
+          <p>Hesap sahibinin kimliği bilinmiyorsa, savcılık soruşturma kapsamında ilgili platformdan ve internet servis sağlayıcılarından bilgi isteyebilir.</p>
+
+          <h2>Haksız tahrik ve karşılıklı hakaret</h2>
+          <p>Hakaret, mağdurun hukuka aykırı bir fiiline tepki olarak işlenmişse ceza <strong>üçte birine kadar indirilebilir veya hiç verilmeyebilir</strong> (TCK m. 129). Hakaretin karşılıklı olarak işlenmesi hâlinde de taraflardan biri veya her ikisi hakkında ceza verilmeyebilir. Bu değerlendirme olayın somut koşullarına göre mahkeme tarafından yapılır.</p>
+
+          <h2>Şikâyet süresi ve soruşturma</h2>
+          <p>Hakaret suçu, kamu görevlisine görevinden dolayı işlenen hakaret hariç, <strong>şikâyete bağlıdır</strong>. Mağdur, fiili ve faili öğrendiği tarihten itibaren <strong>altı ay</strong> içinde şikâyette bulunmazsa soruşturma yapılamaz (TCK m. 73). Şikâyet, Cumhuriyet başsavcılığına veya kolluğa (polis ya da jandarma) yapılabilir.</p>
+          <p>Şikâyete bağlı hakaret suçları <strong>uzlaştırma</strong> kapsamındadır. Soruşturma aşamasında taraflara uzlaştırma teklif edilir; uzlaşma sağlanır ve edim yerine getirilirse kovuşturmaya yer olmadığına karar verilir. Uzlaşma sağlanamazsa savcılık, yeterli şüphe varsa iddianame düzenler.</p>
+          <p>Mağdur, şikâyetinden kural olarak hüküm kesinleşinceye kadar vazgeçebilir; şikâyetten vazgeçme, sanık kabul etmedikçe sonuç doğurmaz.</p>
+
+          <h2>Hakarete uğrayan kişi tazminat isteyebilir mi?</h2>
+          <p>Evet. Hakarete uğrayan kişi, ceza soruşturmasından bağımsız olarak kişilik haklarının ihlali nedeniyle asliye hukuk mahkemesinde <strong>manevi tazminat</strong> davası açabilir (TBK m. 58). Ceza davasının sonucu tazminat davası için bağlayıcı değildir; ancak ceza dosyasındaki deliller tazminat davasında da kullanılabilir.</p>
+
+          <h2>Hakaret ile eleştiri arasındaki sınır</h2>
+          <p>Her sert söz hakaret değildir. Mahkemeler, ifade özgürlüğü kapsamında kalan, bir olaya veya davranışa yönelik eleştirileri hakaretten ayırır. Bir ürün veya hizmet hakkında yapılan olumsuz değerlendirme ya da kamuoyunu ilgilendiren bir konuda yapılan sert eleştiri, kişiyi aşağılama amacı taşımadığı sürece hakaret sayılmayabilir. Sınırın nerede çizileceği, kullanılan ifadelere ve olayın bağlamına göre belirlenir.</p>
+""",
+    "sss": [
+      ("Hakaret suçunun cezası ne kadar?",
+       "Hakaretin temel cezası üç aydan iki yıla kadar hapis veya adli para cezasıdır. Alenen işlenirse ceza altıda biri oranında artırılır; kamu görevlisine görevinden dolayı işlenirse cezanın alt sınırı bir yıldan az olamaz."),
+      ("WhatsApp'tan gelen hakaret mesajı suç mu?",
+       "Evet. Mağdura sesli, yazılı veya görüntülü bir iletiyle yöneltilen hakaret, TCK m. 125/2 uyarınca hakaret suçunu oluşturur. Mesajları silmemek ve ekran görüntüsü almak delil açısından önemlidir."),
+      ("Hakaret için şikâyet süresi ne kadar?",
+       "Hakaret suçu kural olarak şikâyete bağlıdır. Şikâyet, fiili ve faili öğrenme tarihinden itibaren altı ay içinde yapılmalıdır. Kamu görevlisine görevinden dolayı işlenen hakaret ise şikâyete bağlı değildir."),
+      ("Hakaret davasında uzlaştırma var mı?",
+       "Şikâyete bağlı hakaret suçları uzlaştırma kapsamındadır. Taraflar uzlaşır ve kararlaştırılan edim yerine getirilirse kovuşturmaya yer olmadığına karar verilir."),
+      ("Hakarete uğrayan kişi tazminat alabilir mi?",
+       "Evet. Hakarete uğrayan kişi, ceza davasından bağımsız olarak asliye hukuk mahkemesinde kişilik haklarının ihlali nedeniyle manevi tazminat davası açabilir."),
+    ],
+  },
   # ------------------------------------------------------------------ İŞ
   {
     "slug": "ihbar-tazminati-ve-ihbar-sureleri.html",
@@ -796,6 +858,73 @@ MAKALELER += [
           <h2>Zamanaşımı ve arabuluculuk</h2>
           <p>Fazla mesai alacağı <strong>beş yıllık</strong> zamanaşımına tabidir; bu nedenle iş ilişkisi sona erdiğinde son beş yıla ait alacaklar talep edilebilir. Dava açmadan önce <strong>arabulucuya başvurmak zorunludur</strong>.</p>
 """,
+  },
+  {
+    "slug": "is-kazasi-tazminati.html",
+    "cat": "İş Hukuku", "tarih": "2026-12-13", "read": "8 dk okuma",
+    "title": "İş Kazası Tazminatı: Haklar ve Dava Süreci | Gelegen Hukuk",
+    "desc": "İş kazası nedir, işverenin sorumluluğu, maddi ve manevi tazminat, kusur oranı, SGK bildirimi ve zamanaşımı. Gelegen Hukuk, Malatya.",
+    "h1": "İş Kazası Tazminatı: Haklar ve Dava Süreci",
+    "lead": "İş kazası, çalışanın sağlığını ve çoğu zaman çalışma gücünü kalıcı olarak etkileyen bir olaydır. Kazaya uğrayan işçinin hem Sosyal Güvenlik Kurumu'ndan hem de işverenden talep edebileceği haklar vardır. Bu yazıda iş kazasının tanımını, işverenin sorumluluğunu, tazminat kalemlerini ve dava sürecini anlatıyoruz.",
+    "body": """
+          <h2>İş kazası nedir?</h2>
+          <p>5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu m. 13'e göre, sigortalıyı hemen veya sonradan bedenen ya da ruhen engelli hâle getiren ve aşağıdaki durumlardan birinde meydana gelen olay iş kazasıdır:</p>
+          <ul>
+            <li>Sigortalının <strong>işyerinde</strong> bulunduğu sırada,</li>
+            <li>İşveren tarafından yürütülmekte olan iş nedeniyle,</li>
+            <li>İşveren tarafından görevle <strong>başka bir yere gönderilmesi</strong> nedeniyle asıl işini yapmaksızın geçen zamanlarda,</li>
+            <li>Emziren kadın sigortalının çocuğuna süt vermek için ayrılan zamanlarda,</li>
+            <li>Sigortalıların işverence sağlanan bir <strong>taşıtla</strong> işin yapıldığı yere toplu olarak götürülüp getirilmeleri sırasında.</li>
+          </ul>
+          <p>Kazanın iş kazası sayılması için işçinin kusurlu olup olmaması önemli değildir; işçinin kusuru, tazminat miktarının belirlenmesinde dikkate alınır.</p>
+
+          <h2>Kazadan sonra ilk yapılması gerekenler</h2>
+          <p>İşveren, iş kazasını kazadan sonraki <strong>üç iş günü</strong> içinde Sosyal Güvenlik Kurumu'na bildirmekle yükümlüdür. Kazaya uğrayan işçinin veya yakınlarının da şunlara dikkat etmesi önemlidir:</p>
+          <ul>
+            <li>Tedavinin yapıldığı hastaneden olayın iş kazası olduğunu gösteren raporların ve tüm tıbbi belgelerin alınması,</li>
+            <li>Kaza yerinin, kullanılan makinenin ve koşulların fotoğraflanması, olayı gören çalışma arkadaşlarının isimlerinin not edilmesi,</li>
+            <li>Kazanın SGK'ya bildirilip bildirilmediğinin e-Devlet üzerinden kontrol edilmesi,</li>
+            <li>Kolluk veya savcılık tarafından tutanak tutulduysa bir örneğinin istenmesi.</li>
+          </ul>
+          <p>İşveren kazayı bildirmezse veya olayın iş kazası olduğunu kabul etmezse, işçi SGK ve işverene karşı <strong>iş kazasının tespiti</strong> davası açabilir.</p>
+
+          <h2>İşverenin sorumluluğu</h2>
+          <p>6331 sayılı İş Sağlığı ve Güvenliği Kanunu uyarınca işveren, çalışanların sağlığını ve güvenliğini sağlamakla yükümlüdür: Riskleri değerlendirmek, gerekli önlemleri almak, koruyucu donanım sağlamak, çalışanları eğitmek ve alınan önlemlere uyulup uyulmadığını denetlemek bu yükümlülüğün parçalarıdır. Kaza, işverenin bu yükümlülüklere aykırı davranması sonucu meydana gelmişse işveren kusuru oranında tazminatla sorumlu olur.</p>
+          <p>Tazminat davasında taraflardan her birinin <strong>kusur oranı</strong>, genellikle iş güvenliği uzmanı bilirkişilerden alınan raporla belirlenir. İşçinin kendi kusuru varsa tazminat bu oranda azaltılır.</p>
+
+          <h2>Hangi tazminatlar istenebilir?</h2>
+          <ul>
+            <li><strong>Maddi tazminat (iş göremezlik tazminatı):</strong> Kaza nedeniyle çalışma gücünün kaybı veya azalması sonucu işçinin uğradığı gelir kaybı. Hesaplamada işçinin ücreti, yaşı, <strong>sürekli iş göremezlik (meslekte kazanma gücü kaybı) oranı</strong> ve kusur oranları dikkate alınır.</li>
+            <li><strong>Tedavi giderleri:</strong> SGK tarafından karşılanmayan tedavi, ilaç, bakım ve yol giderleri.</li>
+            <li><strong>Manevi tazminat:</strong> Kazanın işçide yol açtığı acı, elem ve üzüntü karşılığı. Miktarı; yaralanmanın ağırlığı, kusur durumu ve tarafların sosyal ve ekonomik durumu gözetilerek hâkim tarafından belirlenir.</li>
+            <li><strong>Ölümlü iş kazalarında:</strong> Ölen işçinin desteğinden yoksun kalan eşi, çocukları ve diğer yakınları için <strong>destekten yoksun kalma tazminatı</strong> ile yakınlar için manevi tazminat.</li>
+          </ul>
+          <p>SGK'nın kazaya uğrayan işçiye bağladığı sürekli iş göremezlik geliri, işverenden istenecek maddi tazminattan <strong>mahsup edilir</strong>; yani aynı zarar iki kez karşılanmaz. Kaza işverenin kusuruyla meydana gelmişse SGK da yaptığı ödemeleri işverenden geri ister (rücu).</p>
+
+          <h2>Sürekli iş göremezlik oranı nasıl belirlenir?</h2>
+          <p>Kazadan sonra işçinin çalışma gücündeki kalıcı kayıp oranı, sağlık kurulu raporlarına dayanılarak SGK tarafından belirlenir. Mahkeme, gerektiğinde bu oranı Adli Tıp Kurumu'ndan alınacak raporla denetler. Bu oran, maddi tazminatın hesabında en belirleyici unsurlardan biridir; bu nedenle tedavi süreci tamamlanıp oran kesinleşmeden tazminat davasının sonuçlanması beklenmez.</p>
+
+          <h2>Dava süreci ve zamanaşımı</h2>
+          <ul>
+            <li><strong>Görevli mahkeme:</strong> İş mahkemesi; iş mahkemesi bulunmayan yerlerde asliye hukuk mahkemesi iş mahkemesi sıfatıyla.</li>
+            <li><strong>Arabuluculuk:</strong> İş kazasından doğan maddi ve manevi tazminat davaları, işçi alacaklarının aksine <a href="zorunlu-arabuluculuk.html">zorunlu arabuluculuk</a> kapsamında değildir; doğrudan dava açılabilir.</li>
+            <li><strong>Zamanaşımı:</strong> Yargıtay uygulamasına göre iş kazasından doğan tazminat talepleri için zamanaşımı süresi <strong>on yıldır</strong>. Süre, zararın kesin olarak öğrenildiği, kural olarak sürekli iş göremezlik oranının kesinleştiği tarihten itibaren başlar.</li>
+            <li><strong>Deliller:</strong> SGK kaza dosyası, iş müfettişi raporu, tıbbi kayıtlar, ücret bordroları, tanık beyanları ve bilirkişi raporları.</li>
+          </ul>
+          <p>İş kazası, aynı zamanda taksirle yaralama veya taksirle öldürme suçu kapsamında ceza soruşturmasına da konu olabilir. Ceza dosyasında alınan kusur raporları tazminat davasında da delil olarak kullanılabilir. İşçinin diğer işçilik alacakları için <a href="kidem-tazminati-sartlari.html">kıdem tazminatı</a> yazımıza da bakabilirsiniz.</p>
+""",
+    "sss": [
+      ("Servisle işe giderken geçirilen kaza iş kazası mı?",
+       "Evet. Sigortalıların işverence sağlanan bir taşıtla işin yapıldığı yere toplu olarak götürülüp getirilmeleri sırasında meydana gelen kaza, 5510 sayılı Kanun m. 13 uyarınca iş kazası sayılır."),
+      ("Kazada işçi de kusurluysa tazminat alabilir mi?",
+       "Evet. İşçinin kusuru tazminat hakkını ortadan kaldırmaz, ancak tazminat miktarı işçinin kusur oranı kadar azaltılır. Kusur oranları genellikle iş güvenliği uzmanı bilirkişi raporuyla belirlenir."),
+      ("İşveren iş kazasını SGK'ya bildirmezse ne olur?",
+       "İşveren kazayı üç iş günü içinde bildirmekle yükümlüdür. Bildirim yapılmazsa işçi, SGK ve işverene karşı iş kazasının tespiti davası açabilir; işveren de idari yaptırımla karşılaşır."),
+      ("İş kazası tazminatı davası için süre ne kadar?",
+       "Yargıtay uygulamasına göre zamanaşımı süresi on yıldır ve kural olarak sürekli iş göremezlik oranının kesinleştiği tarihten itibaren başlar."),
+      ("İş kazası tazminatı için arabulucuya gitmek zorunlu mu?",
+       "Hayır. İş kazası ve meslek hastalığından doğan tazminat davaları zorunlu arabuluculuk kapsamı dışındadır; doğrudan iş mahkemesinde dava açılabilir."),
+    ],
   },
   # ------------------------------------------------------------------ İCRA
   {
@@ -1005,6 +1134,69 @@ MAKALELER += [
           <h2>Kanun yolları</h2>
           <p>İdare ve vergi mahkemesi kararlarına karşı tebliğden itibaren <strong>30 gün</strong> içinde bölge idare mahkemesine istinaf, kanunda sayılan kararlar için ise Danıştay'a temyiz yoluna başvurulabilir. İdari para cezalarının itiraz usulü farklıdır; ayrıntılar için <a href="idari-para-cezasina-itiraz.html">idari para cezasına itiraz</a> yazımıza bakabilirsiniz.</p>
 """,
+  },
+  # ------------------------------------------------------------------ TİCARET
+  {
+    "slug": "zorunlu-arabuluculuk.html",
+    "cat": "Ticaret Hukuku", "tarih": "2026-12-13", "read": "8 dk okuma",
+    "title": "Zorunlu Arabuluculuk Nedir, Hangi Davalarda Gerekir?",
+    "desc": "Dava şartı arabuluculuk: iş, ticari, tüketici, kira ve ortaklığın giderilmesi uyuşmazlıkları, başvuru, süreler ve ücret. Gelegen Hukuk.",
+    "h1": "Zorunlu Arabuluculuk: Hangi Davalarda Önce Arabulucuya Gidilir?",
+    "lead": "Bazı uyuşmazlıklarda mahkemeye gitmeden önce arabulucuya başvurmak kanunen zorunludur; bu adım atlanırsa dava esasa girilmeden reddedilir. Bu yazıda zorunlu arabuluculuğun hangi davaları kapsadığını, nasıl başvurulduğunu ve süreçte nelere dikkat edilmesi gerektiğini anlatıyoruz.",
+    "body": """
+          <h2>Zorunlu arabuluculuk (dava şartı arabuluculuk) nedir?</h2>
+          <p>Arabuluculuk, tarafların tarafsız ve uzman bir arabulucu eşliğinde bir araya gelerek uyuşmazlığı kendi aralarında çözmeye çalıştıkları bir yöntemdir. Kanunun belirli uyuşmazlıklar için öngördüğü <strong>dava şartı arabuluculukta</strong> ise arabulucuya başvurmak, dava açabilmenin ön koşuludur. Arabuluculuk aşaması tamamlanmadan açılan dava, mahkemece herhangi bir işlem yapılmaksızın <strong>usulden reddedilir</strong>.</p>
+          <p>Zorunlu olan, arabulucuya başvurmak ve sürece katılmaktır; anlaşmak zorunlu değildir. Taraflar anlaşamazsa düzenlenen son tutanakla dava yolu açılır.</p>
+
+          <h2>Hangi uyuşmazlıklar zorunlu arabuluculuk kapsamında?</h2>
+          <ul>
+            <li><strong>İş uyuşmazlıkları:</strong> İşçi veya işveren alacağı ve tazminatı ile <a href="ise-iade-davasi-sartlar-sureler.html">işe iade</a> talepleri. Kıdem ve ihbar tazminatı, fazla mesai ücreti, yıllık izin ücreti gibi alacaklar bu kapsamdadır. İş kazası ve meslek hastalığından doğan tazminat davaları ise kapsam dışındadır.</li>
+            <li><strong>Ticari uyuşmazlıklar:</strong> Konusu bir miktar paranın ödenmesi olan ticari alacak ve tazminat talepleri (TTK m. 5/A). Örneğin iki şirket arasındaki fatura alacağı veya ticari satıştan doğan tazminat talebi.</li>
+            <li><strong>Tüketici uyuşmazlıkları:</strong> Tüketici hakem heyetinin görev alanı dışında kalan, yani tüketici mahkemesinde görülecek uyuşmazlıklar.</li>
+            <li><strong>Kira uyuşmazlıkları:</strong> Kira ilişkisinden doğan uyuşmazlıklar; örneğin kira alacağı, kira bedelinin tespiti ve tahliye talepleri. İcra takibi yoluyla tahliye istenmesi bu kuralın dışındadır. Ayrıntılar için <a href="kira-tespit-ve-tahliye-davasi.html">kira tespit ve tahliye davası</a> yazımıza bakabilirsiniz.</li>
+            <li><strong>Ortaklığın giderilmesi:</strong> Paylı veya elbirliği mülkiyetindeki taşınır ve taşınmazların paylaştırılması (<a href="ortakligin-giderilmesi-davasi.html">ortaklığın giderilmesi davası</a>).</li>
+            <li><strong>Kat mülkiyeti ve komşuluk hukuku uyuşmazlıkları:</strong> Kat Mülkiyeti Kanunu'ndan doğan uyuşmazlıklar ile komşular arasındaki uyuşmazlıklar.</li>
+          </ul>
+          <p>Boşanma davaları, ceza davaları ve idari davalar zorunlu arabuluculuk kapsamında değildir.</p>
+
+          <h2>Arabulucuya nasıl başvurulur?</h2>
+          <p>Başvuru, uyuşmazlık hakkında davaya bakmaya yetkili mahkemenin bulunduğu yerdeki <strong>adliyenin arabuluculuk bürosuna</strong> yapılır; iş uyuşmazlıklarında karşı tarafın yerleşim yerindeki veya işin yapıldığı yerdeki büroya başvurulur. Malatya'daki uyuşmazlıklar için Malatya Adliyesi'ndeki arabuluculuk bürosuna başvurulabilir. Büro, sicilde kayıtlı arabulucular arasından bir arabulucu görevlendirir. Taraflar isterse başvurudan önce bir arabulucu üzerinde birlikte de anlaşabilir.</p>
+          <p>Başvuruda tarafların kimlik ve iletişim bilgileri ile uyuşmazlığın kısa bir açıklaması yeterlidir. Arabulucu tarafları telefonla veya yazılı olarak toplantıya davet eder; görüşmeler yüz yüze yapılabileceği gibi uygun hâllerde ses ve görüntü aktarımıyla da yapılabilir.</p>
+
+          <h2>Arabuluculuk süreci ne kadar sürer?</h2>
+          <p>Arabulucu, kural olarak başvurunun kendisine ulaşmasından itibaren <strong>üç hafta</strong> içinde süreci sonuçlandırır; bu süre zorunlu hâllerde en fazla bir hafta uzatılabilir. Ticari uyuşmazlıklarda süre <strong>altı hafta</strong>dır ve en fazla iki hafta uzatılabilir.</p>
+          <p>Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlenmesine kadar geçen sürede <strong>zamanaşımı durur</strong> ve hak düşürücü süreler işlemez. Bu nedenle arabuluculuk süreci, dava açma süresini kaçırma riskine yol açmaz.</p>
+
+          <h2>Toplantıya katılmamanın sonucu</h2>
+          <p>Taraflardan biri geçerli bir mazereti olmadan ilk arabuluculuk toplantısına katılmazsa ve süreç bu nedenle sona ererse, sonradan açılan davada <strong>kısmen veya tamamen haklı çıksa bile</strong> yargılama giderlerinin tamamından sorumlu tutulur ve lehine vekâlet ücretine hükmedilmez. Bu nedenle arabuluculuk davetini dikkate almak ve toplantıya katılmak önemlidir.</p>
+
+          <h2>Arabuluculuk ücreti kim öder?</h2>
+          <p>Taraflar anlaşamazsa, iki saati aşmayan görüşmelere ilişkin arabuluculuk ücreti Adalet Bakanlığı bütçesinden karşılanır. Anlaşma sağlanırsa arabulucunun ücreti, aksi kararlaştırılmadıkça taraflarca <strong>eşit olarak</strong> ödenir ve tutar, her yıl yayımlanan Arabuluculuk Asgari Ücret Tarifesi'ne göre belirlenir.</p>
+
+          <h2>Anlaşma belgesi ne işe yarar?</h2>
+          <p>Taraflar anlaşırsa varılan sonuç bir <strong>anlaşma belgesine</strong> yazılır. Taraflar ve avukatları ile arabulucunun birlikte imzaladığı anlaşma belgesi, ayrıca bir onay gerekmeksizin <strong>ilam niteliğinde belge</strong> sayılır; ödeme yapılmazsa doğrudan icra takibine konu edilebilir. Avukat bulunmayan hâllerde belgenin icra edilebilirliği için mahkemeden şerh alınabilir.</p>
+          <p>Anlaşma belgesinde yer alan konular hakkında taraflar daha sonra dava açamaz. Bu nedenle belgenin kapsamı, ödenecek tutar, ödeme tarihi ve gecikme hâlinde uygulanacak faiz açıkça yazılmalıdır.</p>
+
+          <h2>Arabuluculuğa hazırlanırken</h2>
+          <ul>
+            <li>Talebinizi destekleyen belgeleri (sözleşme, fatura, bordro, yazışmalar) önceden hazırlayın.</li>
+            <li>Alacağınızın tutarını ve dayanağını hesaplayın; neyi kabul edebileceğinizi baştan belirleyin.</li>
+            <li>Karşı tarafın ileri sürebileceği itirazları düşünün; dava açılırsa sürecin ne kadar sürebileceğini ve maliyetini göz önünde bulundurun.</li>
+            <li>Anlaşma belgesini imzalamadan önce her maddeyi okuyun; imzalanan belge kesin hüküm gibi sonuç doğurur.</li>
+          </ul>
+""",
+    "sss": [
+      ("Arabulucuya gitmeden doğrudan dava açabilir miyim?",
+       "Uyuşmazlık zorunlu arabuluculuk kapsamındaysa hayır. Arabulucuya başvurulmadan açılan dava, dava şartı yokluğu nedeniyle usulden reddedilir. Kapsam dışındaki uyuşmazlıklarda ise doğrudan dava açılabilir."),
+      ("Arabuluculukta anlaşmak zorunlu mu?",
+       "Hayır. Zorunlu olan arabulucuya başvurmak ve sürece katılmaktır. Taraflar anlaşamazsa arabulucu son tutanağı düzenler ve bu tutanakla dava açılabilir."),
+      ("İlk arabuluculuk toplantısına katılmazsam ne olur?",
+       "Geçerli bir mazeret olmadan ilk toplantıya katılmayan taraf, sonradan açılan davada haklı çıksa bile yargılama giderlerinin tamamından sorumlu tutulur ve lehine vekâlet ücretine hükmedilmez."),
+      ("Arabuluculuk süresince dava açma süresi işler mi?",
+       "Hayır. Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlenmesine kadar zamanaşımı durur ve hak düşürücü süreler işlemez."),
+      ("İş kazası tazminatı için arabulucuya gitmek gerekir mi?",
+       "Hayır. İş kazası ve meslek hastalığından doğan maddi ve manevi tazminat davaları zorunlu arabuluculuk kapsamı dışındadır; doğrudan iş mahkemesinde dava açılabilir."),
+    ],
   },
   # ------------------------------------------------------------------ TAZMİNAT
   {
